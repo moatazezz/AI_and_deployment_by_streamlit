@@ -12,7 +12,7 @@ st.markdown("---")
 # ────────────────────────────────────────────────────────
 st.header("1 — Display Image from URL")
 
-img_url = "https://upload.wikimedia.org/wikipedia/commons/3/3a/Cat03.jpg"
+img_url = "https://en.wikipedia.org/wiki/File:White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg"
 
 st.image(img_url, caption="A cute Cat from Wikipedia", width=300)
 
