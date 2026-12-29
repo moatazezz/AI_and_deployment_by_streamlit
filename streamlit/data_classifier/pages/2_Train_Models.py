@@ -3,10 +3,10 @@ import streamlit as st
 
 from utils import KerasClassifier, init_state, need_data, show_sidebar
 
-st.set_page_config(page_title="Train Models", page_icon="🏋️", layout="wide")
+st.set_page_config(page_title="Train Models", page_icon="", layout="wide")
 init_state()
 
-st.title("🏋️ Train the Models")
+st.title("Train the Models")
 if st.session_state.data is None:
     show_sidebar()
 need_data()

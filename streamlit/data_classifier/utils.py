@@ -28,10 +28,11 @@ def init_state():
 def show_sidebar():
     """The same status box on every page."""
     with st.sidebar:
-        st.markdown("### Status")
         # ========== TASK 1B: START ==========
         # Write your name in the sidebar. Use: st.write("...")
+        st.write("Modified by: Moataz Mohamed")
         # ========== TASK 1B: END ==========
+        st.markdown("### Status")
         s = st.session_state
         st.write("**Data:**", "✅ Ready" if s.data is not None else "❌ Not loaded")
         st.write("**Classes:**", ", ".join(s.class_names) or "None")

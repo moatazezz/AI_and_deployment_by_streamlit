@@ -4,19 +4,19 @@ from pathlib import Path
 
 from utils import init_state, show_sidebar
 
-st.set_page_config(page_title="Data Classifier", page_icon="📊", layout="wide")
+st.set_page_config(page_title="Dynamic Data Classification App", page_icon="📊", layout="wide")
 init_state()
 
 # ========== TASK 1A: START ==========
 # Change the title of the app
-st.title("📊 Data Classification App")
+st.title("📊 Dynamic Data Classification App")
 # ========== TASK 1A: END ==========
 st.write("Load a table, train several models, predict a new case and compare the results.")
 
 # ── 1. Choose the data ────────────────────────────────────────────────────────
 st.header("1. Choose the data")
 DATA_DIR = Path(__file__).parent / "data"
-source = st.radio("Data source", ["Iris (sample)", "Wine (sample)", "Upload my CSV"], horizontal=True)
+source = st.radio("Data source", ["Iris (sample)", "Upload my CSV"], horizontal=True)
 
 df = None
 if source == "Upload my CSV":
@@ -25,8 +25,7 @@ if source == "Upload my CSV":
         df = pd.read_csv(uploaded)
 elif source.startswith("Iris"):
     df = pd.read_csv(DATA_DIR / "iris.csv")
-else:
-    df = pd.read_csv(DATA_DIR / "wine.csv")
+
 
 # ── 2. Choose the target and save ─────────────────────────────────────────────
 if df is not None:
