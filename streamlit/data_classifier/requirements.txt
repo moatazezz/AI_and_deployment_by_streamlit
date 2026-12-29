@@ -1,5 +1,5 @@
 streamlit>=1.50
-numpy
+numpy<2.6
 pandas
 matplotlib
 seaborn
