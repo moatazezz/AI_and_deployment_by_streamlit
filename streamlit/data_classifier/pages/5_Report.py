@@ -19,3 +19,10 @@ need_models()
 # 4. Add a download button:     st.download_button("Download",
 #                                   table.to_csv(index=False), "report.csv")
 # ========== TASK 5: END ==========
+st.write(f"Number of rows: {len(st.session_state.data)}")
+df = pd.DataFrame({
+    "Model": list(st.session_state.accuracies.keys()),
+    "Accuracy (%)": [acc * 100 for acc in st.session_state.accuracies.values()]
+})
+st.dataframe(df, width="stretch")
+st.download_button("Download", df.to_csv(index=False), "report.csv")

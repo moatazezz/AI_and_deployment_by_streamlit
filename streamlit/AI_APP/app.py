@@ -48,7 +48,7 @@ with st.sidebar:
 
     st.markdown("### 📌 Pages")
     st.markdown("- 🏠 **Home** — Upload dataset here")
-    st.markdown("- 🏋️ **Train Models** — Train all classifiers")
+    st.markdown("- **Train Models** — Train all classifiers")
     st.markdown("- 🖼️ **Upload & Predict** — Classify one image")
     st.markdown("- 📊 **Results** — Compare all models")
     st.markdown("---")
@@ -133,7 +133,7 @@ with col1:
 
 with col2:
     st.markdown("### Step 2")
-    st.markdown("#### 🏋️ Train Models")
+    st.markdown("####  Train Models")
     st.write("Go to **Train Models** to train SVM, KNN, Random Forest, ANN, CNN, and MobileNetV2.")
     st.info("👈 Use the sidebar to navigate")
 
