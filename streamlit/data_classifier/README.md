@@ -13,7 +13,7 @@ Search the code for `TASK 1` to `TASK 5`. Write your code between START and END.
 
 ## Dataset
 
-The dataset is in the `data` folder: `iris.csv` (150 rows, 3 classes) and `wine.csv` (178 rows, 3 classes).
+The dataset is in the `data` folder: `iris.csv` (150 rows, 3 classes) .
 Source: UCI Machine Learning Repository, exported from scikit-learn.
 
 ## Run it
